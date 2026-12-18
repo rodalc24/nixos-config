@@ -33,6 +33,8 @@
       elan
 
       opencode
+
+      thunderbird
     ];
     programs.direnv.enable = true;
   };
